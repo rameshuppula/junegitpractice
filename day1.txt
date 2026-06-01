@@ -1,2 +1,3 @@
 hi all today my day1
 tell me ow to use git
+hello
